@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>食品包装信息展示</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        body {padding: 20px; background: #f8f8f8; font-family: "Microsoft YaHei", sans-serif; max-width: 500px; margin: 0 auto;}
+        /* 食品数据展示区：卡片样式，居中，带边框阴影，适配包装风格 */
+        .food-info {background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 25px; border: 1px solid #eee; box-shadow: 0 2px 8px rgba(0,0,0,0.08);}
+        .food-info h3 {text-align: center; font-size: 18px; color: #333; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px dashed #eee;}
+        .info-item {display: flex; margin-bottom: 12px; font-size: 15px;}
+        .info-item:last-child {margin-bottom: 0;}
+        .info-label {width: 80px; color: #666; font-weight: 500;}
+        .info-content {color: #333; flex: 1; word-break: break-all;}
+        /* 小程序码样式：居中，白边适配扫码 */
+        .mini-qr {text-align: center; margin-bottom: 25px;}
+        .mini-qr img {width: 180px; height: 180px; border: 1px solid #eee; padding: 10px; background: #fff; border-radius: 8px;}
+        /* 6张图片：2列排版，间距适中，圆角更美观 */
+        .pic-list {display: grid; grid-template-columns: 1fr 1fr; gap: 12px;}
+        .pic-list img {width: 100%; border-radius: 8px; border: 1px solid #eee;}
+    </style>
+</head>
+<body>
+    <!-- 新增：食品数据展示区（产地/原料/生产环境） -->
+    <div class="food-info">
+        <h3>食品基础信息</h3>
+        <div class="info-item">
+            <span class="info-label">产  地：</span>
+            <span class="info-content">河南省商丘市虞城县</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">原  料：</span>
+            <span class="info-content">小麦粉、大米粉、食用植物油、食用玉米粉、白砂糖</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">生产车间：</span>
+            <span class="info-content">1号车间</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">生产环境：</span>
+            <span class="info-content">十万级洁净车间，符合GB/T22699标准</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">生产温度：</span>
+            <span class="info-content">23.5度</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">生产湿度：</span>
+            <span class="info-content">50%</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">生产日期：</span>
+            <span class="info-content">20251225</span>
+        </div>
+        <!-- 如需加项直接复制上面的info-item模块即可，比如保质期/储存方式 -->
+        <!--
+        <div class="info-item">
+            <span class="info-label">保质期：</span>
+            <span class="info-content">12个月</span>
+        </div>
+        -->
+    </div>
+
+    <!-- 原：小程序二维码区域 -->
+    <div class="mini-qr">
+        <img src="mini_qr.jpg" alt="扫码进入小程序">
+    </div>
+
+    <!-- 原：6张展示图片区域 -->
+    <div class="pic-list">
+        <img src="pic1.jpg" alt="食品展示图1">
+        <img src="pic2.jpg" alt="食品展示图2">
+        <img src="pic3.jpg" alt="食品展示图3">
+        <img src="pic4.jpg" alt="食品展示图4">
+        <img src="pic5.jpg" alt="食品展示图5">
+        <img src="pic6.jpg" alt="食品展示图6">
+</body>
+</html>
